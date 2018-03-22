@@ -1,2 +1,4 @@
 _site/
 .sass-cache/
+config.bat
+node_modules
